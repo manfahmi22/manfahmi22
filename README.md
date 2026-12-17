@@ -94,3 +94,12 @@ Company projects are summarized here to respect confidentiality.
 ### Always learning, always building.
 
 </div>
+
+---
+
+## 🎯 Current Focus
+
+- Developing real-world web applications
+- Building business process automation solutions
+- Improving my Python programming skills
+- Preparing for a degree in Artificial Intelligence
